@@ -89,6 +89,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Launch center pro](https://contrast.co/launch-center-pro/) - Create easily accessible shortcuts to open apps, activate URL schemes and more.
 - [MindNode](https://mindnode.com/) - Visualise your thoughts and ideas with mind maps.
 - [Notion](https://www.notion.so) - The all-in-one workspace - for notes, tasks, wikis, and databases.
+- [Off Grid AI Mobile](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) - Chat with AI models, ask about photos and transcribe speech offline, all on the iPhone ([source](https://github.com/off-grid-ai/OGAM)).
 - [PDF Expert](https://pdfexpert.com/) - Read and edit PDF files.
 - [Scanbot](https://itunes.apple.com/us/app/scanbot-scanner-app-fax/id834854351?mt=8) - Scan documents and QR codes.
 - [Soulver](http://www.acqualia.com/soulver/iphone/) - Notepad calculator for quick calculations.
