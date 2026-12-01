@@ -115,6 +115,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Travelling
 
 - [CityMaps2Go](https://itunes.apple.com/us/app/citymaps2go-plan-trips-travel-guide-offline-maps/id408866084?mt=8) - Has downloadable offline maps for travelling with no connectivity.
+- [Local Translate](https://apps.apple.com/us/app/id6837955494) - Offline translator for travel: type, snap a menu or talk face to face with no signal. Pay once, no account.
 
 ## Related
 
