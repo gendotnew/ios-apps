@@ -104,6 +104,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [1Password](https://itunes.apple.com/us/app/1password-password-manager-and-secure-wallet/id568903335?mt=8) - Password manager keeping your passwords under one secure vault.
 - [Authy](https://itunes.apple.com/us/app/authy/id494168017?mt=8) - Convenient two-factor authentication.
+- [Infinity Vaults](https://www.infinityvaults.com/) - Encrypted vault for photos, files and passwords with a private browser and on-device AI.
 
 ## Social
 
