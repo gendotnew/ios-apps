@@ -47,6 +47,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [YNAB classic](https://itunes.apple.com/us/app/ynab-classic/id372076250?mt=8) - Free iOS client for [YNAB](https://www.youneedabudget.com/) app that lets you [be proactive](https://www.youneedabudget.com/method/) with your budgeting.
 - [WealthFront](https://www.wealthfront.com/) - Financial Planning & Robo-Investing for Millennials.
+- [Billsmith](https://apps.apple.com/app/id6825298035) - Quotes and invoices for tradespeople, with UK VAT and CIS, US sales tax and overdue reminders. Free with a paid Pro upgrade.
 
 ## Fitness
 
