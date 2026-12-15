@@ -54,6 +54,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Games
 
+- [MeowChat](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971) - Interactive cat meow translator, soundboard toy, and daily pet mood journal.
 - [Lichess](https://itunes.apple.com/us/app/lichess-online-chess/id968371784?mt=8) - Open source chess game with online gameplay and challenges.
 
 ## Journalling
@@ -80,6 +81,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Productivity
 
+- [CueLens](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198) - Floating Picture-in-Picture teleprompter with on-device voice-follow scrolling and 4K recording.
+- [VeloSign](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528) - Private on-device PDF signer, form filler, scanner, and local Wi-Fi transfer utility.
 - [2Do](https://www.2doapp.com) - Powerful and flexible GTD task manager.
 - [Adguard](https://itunes.apple.com/us/app/adguard-adblock-and-privacy-protection/id1047223162?mt=8) - Content blocker for Safari blocking ads using [native Safari blocking API](https://developer.apple.com/library/content/documentation/Extensions/Conceptual/ContentBlockingRules/Introduction/Introduction.html).
 - [BTT remote](http://bttremote.com) - Remotely control your macOS (requires [BetterTouchTool](https://www.boastr.net/) installation).
