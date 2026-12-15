@@ -109,6 +109,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [LetterBoxd](https://itunes.apple.com/us/app/letterboxd-the-social-network-for-film-lovers/id1054271011?mt=8) - Social network for film lovers.
 - [Medium](https://itunes.apple.com/us/app/medium/id828256236?mt=8) - Online reading platform.
+- [ownz](https://ownz.io) - Bot-free, human-only social network where posts are spoken or typed live on camera.
 - [Quora](https://itunes.apple.com/us/app/quora/id456034437?mt=8) - Q&A platform to share knowledge.
 - [Tweetbot](https://tapbots.com/tweetbot/) - Client for [Twitter](https://twitter.com).
 
