@@ -90,6 +90,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MindNode](https://mindnode.com/) - Visualise your thoughts and ideas with mind maps.
 - [Notion](https://www.notion.so) - The all-in-one workspace - for notes, tasks, wikis, and databases.
 - [PDF Expert](https://pdfexpert.com/) - Read and edit PDF files.
+- [SayLater](https://apps.apple.com/app/apple-store/id6845489688?pt=129964686&ct=sl26_gh20ios&mt=8) - Set reminders by voice and get a backup ring if you miss the vibration.
 - [Scanbot](https://itunes.apple.com/us/app/scanbot-scanner-app-fax/id834854351?mt=8) - Scan documents and QR codes.
 - [Soulver](http://www.acqualia.com/soulver/iphone/) - Notepad calculator for quick calculations.
 - [Streaks](https://streaksapp.com) - Mark and follow up on important habits.
