@@ -98,6 +98,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Ulysses](https://www.ulyssesapp.com/) - Powerful and flexible writing app.
 - [Week Cal](https://itunes.apple.com/us/app/week-calendar/id381059732?mt=8) - Set and stay on top of calendar events.
 - [Workflow](https://workflow.is/) - Automate simple tasks via [URL schemes](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Inter-AppCommunication/Inter-AppCommunication.html).
+- [Zipp](https://www.zippdesk.com/) - Remote desktop for iPhone and iPad (TestFlight) to control Mac, Windows and Linux computers, with multi-monitor sessions, file transfer and a remote terminal.
 - [Timpler](https://timpler.com/) - Simple and powerful tasks and habits tracker app.
 
 ## Security
