@@ -87,6 +87,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Due](http://www.dueapp.com/) - Set quick reminders for things.
 - [Duet](https://www.duetdisplay.com/) - Ex-Apple Engineers turn your iPad into an extra display.
 - [Launch center pro](https://contrast.co/launch-center-pro/) - Create easily accessible shortcuts to open apps, activate URL schemes and more.
+- [Leafcue](https://runlumi.app/apps/leafcue/) - Free offline plant watering reminder for iPhone and iPad with no ads, account, or tracking.
 - [MindNode](https://mindnode.com/) - Visualise your thoughts and ideas with mind maps.
 - [Notion](https://www.notion.so) - The all-in-one workspace - for notes, tasks, wikis, and databases.
 - [PDF Expert](https://pdfexpert.com/) - Read and edit PDF files.
