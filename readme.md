@@ -115,6 +115,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Travelling
 
 - [CityMaps2Go](https://itunes.apple.com/us/app/citymaps2go-plan-trips-travel-guide-offline-maps/id408866084?mt=8) - Has downloadable offline maps for travelling with no connectivity.
+- [Smooth Air](https://apps.apple.com/app/id6819322276) - Fear of flying app with breathing exercises and cabin sounds explained by flight phase, working offline.
 
 ## Related
 
