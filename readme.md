@@ -42,6 +42,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Terminology](http://agiletortoise.com/terminology/) - Quickly lookup unknown words using a dictionary.
 - [V for Wiki](http://v-for-wiki.com/) - Read wikipedia with beautiful typography.
 - [WolframAlpha](https://itunes.apple.com/us/app/wolframalpha/id334989259?mt=8) - Mathematical compute engine.
+- [Word Atlas (Ciguang)](https://apps.apple.com/us/app/id6827459612) - Visual English & IELTS vocabulary app with 7,298 custom scene illustrations, UK & US voiced example sentences, 3D word-family constellation, and offline FSRS-6 spaced repetition. ([GitHub](https://github.com/designfuchen/word-atlas))
 
 ## Finance
 
