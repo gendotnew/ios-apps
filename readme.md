@@ -47,6 +47,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [YNAB classic](https://itunes.apple.com/us/app/ynab-classic/id372076250?mt=8) - Free iOS client for [YNAB](https://www.youneedabudget.com/) app that lets you [be proactive](https://www.youneedabudget.com/method/) with your budgeting.
 - [WealthFront](https://www.wealthfront.com/) - Financial Planning & Robo-Investing for Millennials.
+- [MileScope](https://apps.apple.com/us/app/milescope/id6841264272) - Automatic mileage log for iPhone with background trip detection, Shift Mode, and free PDF or CSV export.
 
 ## Fitness
 
