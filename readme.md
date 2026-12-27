@@ -86,6 +86,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Calm](https://itunes.apple.com/us/app/calm-meditation-to-relax-focus-sleep-better/id571800810?mt=8) - Simple meditation app.
 - [Due](http://www.dueapp.com/) - Set quick reminders for things.
 - [Duet](https://www.duetdisplay.com/) - Ex-Apple Engineers turn your iPad into an extra display.
+- [EasySeal](https://apps.apple.com/app/id1539241240) - Offline open-source electronic seal studio, physical stamp cutout tool, and PDF stamper with cross-page seals and Apple Pencil handwritten signatures ([Source](https://github.com/youyinian288/EasySeal-ios-opensource)).
 - [Launch center pro](https://contrast.co/launch-center-pro/) - Create easily accessible shortcuts to open apps, activate URL schemes and more.
 - [MindNode](https://mindnode.com/) - Visualise your thoughts and ideas with mind maps.
 - [Notion](https://www.notion.so) - The all-in-one workspace - for notes, tasks, wikis, and databases.
