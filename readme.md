@@ -55,6 +55,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Games
 
 - [Lichess](https://itunes.apple.com/us/app/lichess-online-chess/id968371784?mt=8) - Open source chess game with online gameplay and challenges.
+- [Question Cards](https://questioncards.app) - Conversation card game with questions for couples, friends, first dates and parties, free on iPhone and iPad.
 
 ## Journalling
 
