@@ -99,6 +99,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Week Cal](https://itunes.apple.com/us/app/week-calendar/id381059732?mt=8) - Set and stay on top of calendar events.
 - [Workflow](https://workflow.is/) - Automate simple tasks via [URL schemes](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Inter-AppCommunication/Inter-AppCommunication.html).
 - [Timpler](https://timpler.com/) - Simple and powerful tasks and habits tracker app.
+- [Egg Science (鸡蛋科学)](https://apps.apple.com/cn/app/id6824356900) - Boiled egg timer for iPhone with seven doneness levels and 41 offline egg recipes, free and with no login.
 
 ## Security
 
