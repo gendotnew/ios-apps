@@ -50,6 +50,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Fitness
 
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359) - Export Apple Health data to CSV on iPhone and iPad.
 - [Strong](https://itunes.apple.com/us/app/strong-workout-tracker-gym-log-exercise-journal/id464254577?mt=8) - Track workouts and see your progress.
 
 ## Games
