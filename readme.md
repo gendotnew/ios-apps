@@ -79,6 +79,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Overcast](https://overcast.fm/) - Podcast app with [smart speed](https://medium.com/@eped/overcasts-smart-speed-vs-real-time-a759549ab48b) and simple interface.
 
 ## Productivity
+- [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103) — 12-in-1 precision iPhone bubble level, laser, 2D/3D angle finder, protractor, metal detector, barometer, compass & ruler. Zero ads.
 
 - [2Do](https://www.2doapp.com) - Powerful and flexible GTD task manager.
 - [Adguard](https://itunes.apple.com/us/app/adguard-adblock-and-privacy-protection/id1047223162?mt=8) - Content blocker for Safari blocking ads using [native Safari blocking API](https://developer.apple.com/library/content/documentation/Extensions/Conceptual/ContentBlockingRules/Introduction/Introduction.html).
