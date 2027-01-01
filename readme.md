@@ -42,6 +42,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Terminology](http://agiletortoise.com/terminology/) - Quickly lookup unknown words using a dictionary.
 - [V for Wiki](http://v-for-wiki.com/) - Read wikipedia with beautiful typography.
 - [WolframAlpha](https://itunes.apple.com/us/app/wolframalpha/id334989259?mt=8) - Mathematical compute engine.
+- [Mathcamp](https://mathcamp.app/) - Offline math practice for iPhone and iPad, with hints, worked examples, spaced repetition and short review sessions.
 
 ## Finance
 
@@ -55,11 +56,14 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Games
 
 - [Lichess](https://itunes.apple.com/us/app/lichess-online-chess/id968371784?mt=8) - Open source chess game with online gameplay and challenges.
+- [Duobingo](https://www.duobingo.app/) - Free bingo for two on iPhone and iPad. Team up or compete with a friend online, share one screen, or play offline with Seven, an AI partner.
+- [PlayEagle](https://www.playeagle.app/) - Coastal golf for iPhone and iPad, with carry, spin and wind on 25 three-hole courses above the sea. Play offline, no account, no subscription.
 
 ## Journalling
 
 - [Day One](http://dayoneapp.com/) - Write journal entries with multiple photographs and journals [end to end encrypted](http://help.dayoneapp.com/day-one-sync/end-to-end-encryption-faq).
 - [MirrorNotes](https://mirrornotes.org) - Private AI journaling where all AI (daily prompts, mood tracking, Ask-your-journal) runs on-device via Gemma 3. Journal text never leaves your iPhone. Free to write forever.
+- [Mirror Health](https://www.mirrorhealth.app/) - Private wellness camera and photo journal for face, hair, physique and whole-body check-ins, without scores, diagnoses or a social feed.
 
 ## Music
 
@@ -77,6 +81,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Breaker](https://www.breaker.audio/) - The social podcast app.
 - [Castro](http://supertop.co/castro/) - Track lots of podcasts at once without getting overwhelmed.
 - [Overcast](https://overcast.fm/) - Podcast app with [smart speed](https://medium.com/@eped/overcasts-smart-speed-vs-real-time-a759549ab48b) and simple interface.
+- [Podvast](https://podvast.app/) - New form of AI podcast listening for accelerated learning, with short audio briefings on AI, science and world affairs, linked sources and recall checks.
 
 ## Productivity
 
@@ -99,6 +104,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Week Cal](https://itunes.apple.com/us/app/week-calendar/id381059732?mt=8) - Set and stay on top of calendar events.
 - [Workflow](https://workflow.is/) - Automate simple tasks via [URL schemes](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Inter-AppCommunication/Inter-AppCommunication.html).
 - [Timpler](https://timpler.com/) - Simple and powerful tasks and habits tracker app.
+- [HiGod](https://www.higod.app/) - Private AI prayer and devotional reflection companion for iPhone and iPad, with quiet chats, slow reading and saved prayers.
+- [Newhabit](https://newhabit.app/) - No-streak habit planner for building or replacing a habit, with a familiar cue, a small step for busy days and a private check-in.
 
 ## Security
 
