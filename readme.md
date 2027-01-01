@@ -67,6 +67,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Photography
 
+- [arcam](https://arcam.cc) - Artists' camera for iPhone with 42 color and black-and-white looks previewed live.
 - [Instagram](https://itunes.apple.com/us/app/instagram/id389801252?mt=8) - Photo sharing social network owned by [Facebook](http://en.wikipedia.org/wiki/Facebook).
 - [Pixelmator](http://www.pixelmator.com/ios/) - Powerful image editor.
 - [Slidebox](http://slidebox.co/) - Quickly delete and organise photos on your phone.
