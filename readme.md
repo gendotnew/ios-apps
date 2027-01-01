@@ -64,6 +64,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Music
 
 - [Spotify](https://itunes.apple.com/us/app/spotify-music/id324684580?mt=8) - Music streaming service.
+- [TempoVela](https://moretea-lab.tech/en/tempovela/) - Native iOS precision metronome, chromatic tuner, and sheet-music practice companion with PDF score follow and tempo ramp training ([App Store](https://apps.apple.com/app/id6831952477)).
 
 ## Photography
 
